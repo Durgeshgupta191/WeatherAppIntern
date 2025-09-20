@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif; 
+    background: linear-gradient(135deg, #7ed0f0, #1c2fd1);
+}
+
+.header {
+    color: #0e0d0d; 
+    padding: 20px; 
+    text-align: center; 
+    margin-bottom: 20px;
+}
+
+h1 {
+    margin: 0; 
+    font-size: 2.5em; 
+}
+
+.input-container {
+    display: flex; 
+    justify-content: center;
+    margin: 20px; 
+}
+
+input {
+    padding: 10px; 
+    margin: 0 10px; 
+    border: 2px solid #5a60e5; 
+    border-radius: 5px; 
+    width: 250px; 
+}
+
+button {
+    padding: 10px 20px; 
+    font-size: 1em;
+    color: #fff; 
+    background-color: #e43a3a; 
+    border: none; 
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s; 
+}
+
+button:hover {
+    background-color: #c02020; 
+}
+
+.loading {
+    display: none; /* Initially hidden */
+    text-align: center; 
+    font-size: 1.2em; 
+}
+.weather-comparison {
+    display: flex; 
+    justify-content: center; 
+    margin-top: 20px; 
+}
+
+.weather-card {
+    background: linear-gradient(135deg,rgb(247, 250, 65),rgb(144, 250, 6));
+    border: 2px solid #f15f5f; 
+    border-radius: 5px;
+    padding: 20px; 
+    margin: 0 10px; 
+    text-align: center; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); 
+    width: 300px;
+    transition: transform 0.2s; 
+}
+
+.weather-card:hover {
+    transform: scale(1.05); 
+}
+
+.weather-card h2 {
+    margin: 0 0 10px; 
+}

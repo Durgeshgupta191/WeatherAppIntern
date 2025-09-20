@@ -1,0 +1,350 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-image: url(IMG/img1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #333;
+}
+/* Loading Bar */
+#loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #1e1e2e;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+  
+  .logo {
+    font-size: 2.5em;
+    color: #00c3ff;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .logo span {
+    color: #fff;
+  }
+  
+  /* Loading Bar */
+  .loading-bar {
+    width: 80%;
+    height: 10px;
+    background-color: #333;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 15px;
+  }
+  
+  .loading-bar .progress {
+    width: 0;
+    height: 100%;
+    background-color: #ff9800;
+    animation: loadProgress 1.5s linear forwards;
+  }
+  
+  /* Loading Text */
+  #loader p {
+    color: #fff;
+    font-size: 1.1em;
+    margin-top: 10px;
+    text-align: center;
+  }
+  
+  /* Keyframes for Loading Progress */
+  @keyframes loadProgress {
+    from {
+      width: 0;
+    }
+    to {
+      width: 100%;
+    }
+  }
+.container {
+    flex: 1;
+    text-align: center;
+    padding: 50px 0;
+}
+
+.heading {
+    font-size: 5em;
+    color: #c8ff00;
+    font-weight: bold;
+    margin-bottom: 20px;
+    background-color: #080808b6;
+    
+  }
+  
+  .heading span {
+    color: #fff;
+  }
+/*
+.heading h1 {
+    font-size: 4.5rem; /* Large font size 
+    color: #ffffff;
+    background-color: #2980b9; 
+    padding: 15px 30px;
+    border-radius: 50px; 
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700; 
+    text-align: center;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.25);  
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.heading h1::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.2));
+    z-index: -1;
+    transform: skewX(-20deg);
+    transition: left 0.6s ease;
+}
+
+.heading h1:hover::before {
+    left: 100%;
+}
+
+.heading h1:hover {
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.4); 
+}
+*/
+.boxes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+   box-shadow: #222;
+}
+
+.box {
+    background-color: rgba(252, 249, 249, 0.808);
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.1s ease, box-shadow 0.3s ease;
+    opacity: 0;
+    transform: translateY(30px);
+    overflow: hidden;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.box.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.box h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #00bcd4;
+    margin-bottom: 10px;
+}
+
+.box p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.box button {
+    padding: 10px 20px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.box button:hover {
+    background-color: #388e3c;
+}
+
+/* Responsive for Smaller Screens */
+@media (max-width: 768px) {
+    .boxes {
+        grid-template-columns: 1fr;
+    }
+}
+
+.footer {
+    background-color: #282828;
+    color: #ffffff;
+    padding: 50px 0;
+}
+
+.container2 {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-column h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-bottom: 2px solid #00bcd4;
+    padding-bottom: 10px;
+    color: #00bcd4;
+}
+
+.footer-column p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    margin-top: 30px;
+}
+
+
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.footer-column {
+    flex-basis: 45%;
+}
+
+.footer-column p {
+    margin: 0;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Comment Section Styling */
+.comment-section {
+    margin-top: 30px;
+}
+
+.comment-section h3 {
+    color: #222;
+    margin-bottom: 15px;
+}
+
+#comment-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button[type="submit"] {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Comment Display Styling */
+.comment-display {
+    margin-top: 20px;
+}
+
+.comment-display h4 {
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.comment {
+    background-color: #f1f1f1;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.comment p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.comment strong {
+    font-weight: bold;
+}
+/* Responsive Footer */
+@media (max-width: 768px) {
+    .footer-columns {
+        flex-direction: column;
+        text-align: center;
+    }
+}

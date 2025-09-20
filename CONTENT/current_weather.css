@@ -1,0 +1,168 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #7ed0f0, #1c2fd1);
+    color: #333;
+}
+
+/* Container Styles */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.header h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: rgb(8, 8, 8);
+    font-size: 50px;
+}
+
+.weather-input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.weather-input button,
+.weather-input input {
+    margin: 5px;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+#searchBtn {
+    background-color: #1417e0;
+    color: white;
+}
+
+#locationBtn {
+    background-color: #ff5722;
+    color: white;
+}
+
+.weather-input input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.weather-input button:hover {
+    transform: scale(1.05);
+}
+
+.weather-input input:focus {
+    border-color: #0971c7;
+}
+
+/* Card Styles */
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    margin-top: 20px;
+    height: auto;
+}
+
+.current-weather {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.details {
+    text-align: left;
+}
+
+.details p {
+    margin: 0;
+}
+
+.details h2 {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.weather-icon img {
+    width: 100px;
+}
+
+/* Additional Weather Details Styles */
+.additional-details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.detail-item {
+    text-align: center;
+    width: 15%;
+    background-color: #dfe5f5;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.detail-item h4 {
+    margin-top: 15px;
+    font-size: 22px;
+    color: #333;
+}
+
+.detail-item p {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Card Footer Styles */
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+
+.card-footer p {
+    font-size: 20px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .weather-input {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .weather-input input {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .additional-details {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .detail-item {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}

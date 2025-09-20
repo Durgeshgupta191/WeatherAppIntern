@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="compare.css">
+    <title>Weather Comparison</title>
+</head>
+<body>
+    <header class="header">
+        <h1>Weather Comparison</h1>
+    </header>
+    <main>
+        <div class="input-container">
+            <input type="text" id="city1_input" placeholder="Enter first city" />
+            <input type="text" id="city2_input" placeholder="Enter second city" />
+            <button id="compareBtn">Compare Weather</button>
+        </div>
+        <div id="loading" class="loading">Loading...</div>
+        <div id="weatherComparison" class="weather-comparison"></div>
+    </main>
+    <script src="compare.js"></script>
+</body>
+</html>

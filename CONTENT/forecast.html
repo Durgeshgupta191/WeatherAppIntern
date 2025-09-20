@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7-Day Weather Forecast</title>
+    <link rel="stylesheet" href="forecast.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Weather Forecast</h2>
+            <div class="weather-input">
+                <input type="text" id="city_input" placeholder="Enter city name">
+                <button type="button" id="searchBtn">Search</button>
+                <button type="button" id="locationBtn">Current Location</button>
+            </div>
+        </div>
+
+        <div id="forecast" class="forecast-container">
+            <!-- Weather forecast cards will be generated here dynamically -->
+        </div>
+    </div>
+
+    <script src="forecast.js"></script>
+</body>
+</html>

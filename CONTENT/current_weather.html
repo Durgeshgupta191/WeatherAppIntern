@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Weather</title>
+    <link rel="stylesheet" href="current_weather.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2> Current Weather</h2>
+            <div class="weather-input">
+                <button type="button" id="locationBtn"><i class="fa-solid fa-location-crosshairs"></i> Current Location </button>
+                <input type="text" name="city" id="city_input" placeholder="Enter city name">
+                <button type="button" id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="current-weather">
+                <div class="details">
+                    <p>Now</p>
+                    <h2>25&deg;C</h2>
+                    <p>Partly Cloudy</p>
+                </div>
+                <div class="weather-icon">
+                    <img src="https://openweathermap.org/img/wn/04d@2x.png" alt="Weather Icon">
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="additional-details">
+                <div class="detail-item">
+                    <p>Humidity</p>
+                    <h4>65%</h4>
+                </div>
+                <div class="detail-item">
+                    <p>Wind Speed</p>
+                    <h4>15 km/h</h4>
+                </div>
+                <div class="detail-item">
+                    <p>UV Index</p>
+                    <h4>Moderate</h4>
+                </div>
+                <div class="detail-item">
+                    <p>Sunrise</p>
+                    <h4>06:45 AM</h4>
+                </div>
+                <div class="detail-item">
+                    <p>Sunset</p>
+                    <h4>06:30 PM</h4>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="card-footer">
+                <p><i class="fa-solid fa-calendar"></i> 07 Oct 2024</p>
+                <p><i class="fa fa-location-dot"></i> New York, USA</p>
+            </div>
+        </div>
+
+
+        <div id="map" style="height: 400px; margin-top: 20px;"></div>
+    </div>
+
+
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="current_weather.js"></script>
+</body>
+</html>

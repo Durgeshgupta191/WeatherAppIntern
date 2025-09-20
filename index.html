@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="CONTENT/A_style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+</head>
+<body>
+
+    <div id="loader">
+        <div class="logo">Weather<span>Information</span></div>
+        <div class="loading-bar">
+          <div class="progress"></div>
+        </div>
+        <p>Loading your Weather Info...</p>
+    </div>
+    <div class="container">
+            <div class="heading"><img src="https://openweathermap.org/img/wn/10d@2x.png" alt="Weather Icon">Weather<span>-Information</span></div>
+
+        <div class="boxes">
+            <div class="box">
+                <h3>Current Weather</h3>
+                <p>Click to know about Current Weather</p>
+                <button onclick="window.location.href='CONTENT/current_weather.html';" id="CW">CLICK</button>
+            </div>
+            <div class="box">
+                <h3>Forecast</h3>
+                <p>Click to know Weather Forecast</p>
+                <button onclick="window.location.href='CONTENT/forecast.html';" id="FC">CLICK</button>
+            </div>
+            <div class="box">
+                <h3>Compare Weather</h3>
+                <p>Click to compare Weather between locations</p>
+                <button onclick="window.location.href='CONTENT/compare.html';" id="CoW">CLICK</button>
+            </div>
+            <div class="box">
+                <h3>Report</h3>
+                <p>Click to Generate Weather report </p>
+                <button onclick="window.location.href='CONTENT/report.html';" id="TH">CLICK</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container2">
+            <div class="footer-columns">
+        
+                <div class="footer-column">
+                    <h3>About Us</h3>
+                    <p>This website is built to provide you with brief weather information around the world.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <p>Email: durgeshg659@gmail.com</p>
+                    <p>Phone: 7860936353</p>
+                    <p>Address: Basti, India</p>
+                </div>
+            </div>
+            
+            <div class="comment-section">
+                <h3 style="color: aliceblue;">Leave a Comment</h3>
+                <form id="comment-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" placeholder="Your Comment" required></textarea>
+                    </div>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+
+        
+            <div class="footer-bottom">
+                <p>&copy; Weather Information 2025. All rights reserved. Durgesh Gupta</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="CONTENT/A_script.js"></script>
+</body>
+</html>
